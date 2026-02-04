@@ -1,0 +1,1 @@
+We will first create a user account: mongo schema-label. Then the user will create a password, then hash. From the hash we will generate a token. Then we will use the token and store it in cookies. Then we will use that cookie to have the token decrypted and get the email. 
